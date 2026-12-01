@@ -128,3 +128,78 @@
 .r5 p {
     margin: 0;
 }
+
+
+.abr1 {
+    max-width: 1200px;
+    margin: 50px auto;
+    margin-top: 200px;
+}
+
+.abr2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.abr3 {
+    font-size: 32px;
+    margin: 0 0 20px;
+}
+
+.abr4 {
+    color: gray;
+    line-height: 25px;
+}
+
+.abr5 {
+    background-color: #eaf7f2;
+    color: #28a879;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+}
+
+.abr6 {
+    display: flex;
+    gap: 25px;
+}
+
+.abr7 {
+    width: 33.33%;
+    background-color: #fafafa;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.abr8 {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.abr9 {
+    padding: 15px;
+}
+
+.abr10 {
+    color: #28a879;
+    font-size: 12px;
+}
+
+.abr11 {
+    font-size: 20px;
+    margin: 10px 0 20px;
+}
+
+.abr12 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.abr13 {
+    color: #ed646d;
+}
