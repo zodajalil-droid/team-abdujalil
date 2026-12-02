@@ -43,3 +43,179 @@
     padding: 8px 16px;
     font-size: 11px;
 }
+
+
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.mm2 {
+    width: 100%;
+    max-width: 905px;
+    margin:  auto;
+    padding-top: 84px;
+    display: flex;
+    align-items: flex-start;
+    gap: 73px;
+}
+
+.nn2 {
+    width: 470px;
+    flex-shrink: 0;
+}
+
+.kk2 {
+    width: 470px;
+    height: 366px;
+    background-color: #c4dce8;
+    border-radius: 17px;
+}
+
+.bb2 {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-top: -28px;
+    margin-left: -91px;
+}
+
+.jj2 {
+    width: 244px;
+    height: 159px;
+    padding: 16px;
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0 8px 30px #dddddd;
+    flex-shrink: 0;
+}
+
+.ii2 {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    margin-left: 192px;
+    margin-top: -38px;
+    margin-bottom: -5px;
+}
+
+.jj2 h3 {
+    font-size: 17px;
+    font-weight: 400;
+    color: #263746;
+    margin-top: 5px;
+}
+
+.ll2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.ll2 p {
+    font-size: 11px;
+    color: #84949a;
+    margin-top: 8px;
+}
+
+.ll2 p:last-child {
+    color: #26a879;
+}
+
+.oo2 {
+    width: 18px;
+    height: 18px;
+}
+
+.qq2 {
+    font-size: 12px;
+    color: #34465a;
+    line-height: 19px;
+    margin-top: 10px;
+}
+
+.pp2 {
+    display: flex;
+    align-items: center;
+    gap: 43px;
+    margin-top: 120px;
+}
+
+.ss2, .dd2 {
+    width: 117px;
+    height: 58px;
+    background-color: #c4dce8;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.rr2 {
+    width: 362px;
+    padding-top: 46px;
+    flex-shrink: 0;
+    margin-left: 100px;
+}
+
+.ee2 {
+    font-size: 11px;
+    color: #26a879;
+    margin-bottom: 8px;
+}
+
+.rr2 h2 {
+    font-size: 23px;
+    font-weight: 500;
+    color: #303030;
+}
+
+.ww2 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.ww2 h3 {
+    font-size: 14px;
+    color: #222;
+}
+
+.vv2 {
+    width: 85px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+.ww2 p {
+    font-size: 13px;
+    color: #333;
+}
+
+.xx2 {
+    font-size: 10px;
+    line-height: 14px;
+    color: #444;
+    margin-top: 36px;
+}
+
+.yy2 {
+    width: 174px;
+    height: 36px;
+    background-color: #26a879;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 13px;
+    margin-top: 40px;
+    margin-left: auto;
+    display: block;
+}
+
+.mz{
+    
+}
