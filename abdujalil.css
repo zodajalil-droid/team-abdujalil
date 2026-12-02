@@ -360,3 +360,93 @@
     height: 100%;
     object-fit: cover;
 }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.jaj1 {
+    width: 100%;
+    max-width: 1200px;
+    height: 520px;
+    margin: 30px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-top: 200px;
+}
+
+.jaj2 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.jaj3 {
+    position: absolute;
+    top: 110px;
+    left: 150px;
+}
+
+.jaj3 h1 {
+    font-size: 34px;
+    color: #222;
+}
+
+.jaj4 {
+    width: 93%;
+    padding: 35px 50px;
+    background-color: white;
+    border-radius: 15px;
+    position: absolute;
+    bottom: 35px;
+    left: 3.5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.jaj5 {
+    width: 50%;
+}
+
+.jaj5 h2 {
+    font-size: 26px;
+    color: #222;
+}
+
+.jaj5 p {
+    font-size: 14px;
+    color: #777;
+    line-height: 24px;
+    margin-top: 12px;
+}
+
+.jaj6 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.jaj6 input {
+    width: 220px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background-color: #f8f8f8;
+    outline: none;
+}
+
+.jaj6 button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background-color: #25a879;
+    color: white;
+    font-size: 14px;
+}
