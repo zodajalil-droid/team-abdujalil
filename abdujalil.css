@@ -262,3 +262,33 @@
     font-size: 14px;
     margin: 0;
 }
+
+.box3{
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(244, 251, 248, 1);
+}
+
+
+.button_header49 {
+    background-color: rgba(36, 171, 112, 1);
+    color: white;
+    border: none;
+    font-size: 14px;
+    padding: 15px 30px;
+    border-radius: 25px;
+    margin-top: 25px;
+}
+
+.tex1{
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.d2{
+   margin-right: 100px;
+}
