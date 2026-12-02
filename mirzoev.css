@@ -509,3 +509,81 @@ h1, h2, h3, p {
     flex-shrink: 0;
     margin-right: 3px;
 }
+
+
+
+
+
+
+
+
+
+.mm6 {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    background-color: #eaf7f1;
+    border-radius: 8px;
+    margin-top: 50px;
+    
+}
+
+.nn6 {
+    width: 300px;
+    height: 300px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 2px 9px #cccccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+    margin-left: 0px;
+}
+
+.nn6 img {
+    width: 160px;
+    height: auto;
+    object-fit: contain;
+}
+
+.kk6 {
+    width: 400px;
+    padding: 35px 45px 35px 65px;
+    
+}
+
+.kk6 h1 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+.kk6 p {
+    font-size: 10px;
+    line-height: 13px;
+    color: #444444;
+    margin-bottom: 13px;
+}
+
+.bb6 {
+    width: 100px;
+    height: 50px;
+    background-color: #26a879;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 8px;
+    margin-top: 3px;
+}
+.mz2{
+    height: 500px;
+    width: 500px;
+}
+  
